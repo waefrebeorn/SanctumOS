@@ -63,3 +63,17 @@ Network Report, Gopher Client, FTP Client, GrDir, and AutoComplete, with Stars w
 32-bit color!
 
 ![](/screenshots/screenshot1.png)
+
+---
+
+## License
+
+Original TempleOS/ZenithOS code remains under the **Unlicense** (public domain).
+See [LICENSE](LICENSE) for details.
+
+All code additions, modifications, and extensions made by waefrebeorn
+fall under the **Waefrebeorn Umbrella License v3.0**.
+See [LICENSE.waefrebeorn](LICENSE.waefrebeorn) for the full license text.
+
+The Waefrebeorn Umbrella License is a custom source-available license.
+It is not OSI-approved and not FSF-approved.
